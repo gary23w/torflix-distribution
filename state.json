@@ -19,9 +19,9 @@
     "url": "https://github.com/microsoft/winget-pkgs/pull/502952"
   },
   "pacstall": {
-    "version": "0.34.2",
-    "release": 475960251,
-    "updated": "2026-12-10T04:52:01.417Z",
+    "version": "0.35.0",
+    "release": 476646821,
+    "updated": "2026-12-10T20:23:18.309Z",
     "url": "https://github.com/pacstall/pacstall-programs/pull/9534"
   },
   "chocolatey": {
