@@ -7,9 +7,9 @@
     "url": "https://github.com/gary23w/homebrew-torflix/blob/main/Casks/torflix.rb"
   },
   "scoop": {
-    "version": "0.34.2",
-    "release": 475960251,
-    "updated": "2026-12-10T04:51:10.016Z",
+    "version": "0.35.0",
+    "release": 476646821,
+    "updated": "2026-12-10T20:22:06.791Z",
     "url": "https://github.com/gary23w/scoop-torflix/blob/main/bucket/torflix.json"
   },
   "winget": {
