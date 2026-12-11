@@ -13,10 +13,10 @@
     "url": "https://github.com/gary23w/scoop-torflix/blob/main/bucket/torflix.json"
   },
   "winget": {
-    "version": "0.35.0",
-    "release": 476646821,
-    "updated": "2026-12-10T20:22:50.774Z",
-    "url": "https://github.com/microsoft/winget-pkgs/pull/502952"
+    "version": "0.36.0",
+    "release": 477408288,
+    "updated": "2026-12-11T10:27:31.762Z",
+    "url": "https://github.com/microsoft/winget-pkgs/pull/503511"
   },
   "pacstall": {
     "version": "0.35.0",
